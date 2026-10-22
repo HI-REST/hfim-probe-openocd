@@ -1,0 +1,18 @@
+# The system's OpenOCD as the GDB server in front of a board: Debian's
+# 0.12.0 (apt install openocd), or any OpenOCD 0.12 or newer on PATH. It
+# carries no binary; the board's template names the openocd package in
+# board.yaml's hardware.host, and hfim doctor checks it. The board's own
+# OpenOCD config (adapter, targets, one GDB port per hart) comes from
+# board.yaml's hardware.probe.config.
+name: hfim-probe-openocd
+version: 0.12.0
+core: ">=1.14,<2"
+description: >-
+  The system OpenOCD (0.12 or newer, open source) with the board's own
+  config: the PolarFire SoC Discovery Kit's embedded FlashPro5, the Spike
+  rig over remote bitbang.
+server:
+  command: openocd
+  args: ["-f", "{config}"]
+  ready: "Listening on port \\d+ for gdb connections"
+  startup_seconds: 20
