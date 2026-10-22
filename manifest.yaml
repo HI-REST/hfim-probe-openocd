@@ -6,7 +6,7 @@
 # board.yaml's hardware.probe.config.
 name: hfim-probe-openocd
 version: 0.12.0
-core: ">=1.14,<2"
+core: ">=1.15,<2"
 description: >-
   The system OpenOCD (0.12 or newer, open source) with the board's own
   config: the PolarFire SoC Discovery Kit's embedded FlashPro5, the Spike
