@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-FileCopyrightText: 2026 HI-REST and the HFIM contributors
+# SPDX-License-Identifier: MIT
 # Nothing to fetch: this package runs the system's OpenOCD. Refuse here,
 # not at the first campaign, when there is none or it is older than 0.12.
 set -euo pipefail
